@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010"><meta name="description" content="Doze Store — camisas de futebol para quem vive essa paixão.">
+  <title>Doze Store | A sua paixão. A sua camisa.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">FUTEBOL É MAIS QUE UM JOGO. É IDENTIDADE. <span>•</span> DOZE STORE</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Doze Store início"><img src="assets/logo.webp" alt="Logotipo Doze Store"><span>DOZE <b>STORE</b></span></a>
+    <nav class="main-nav"><a href="#inicio">Início</a><a href="#catalogo">Camisas</a><a href="#catalogo" data-filter-link="Seleções">Seleções</a><a href="#catalogo" data-filter-link="Retrô">Retrô</a><a href="#sobre">A loja</a></nav>
+    <div class="header-actions"><button class="icon-btn search-toggle" aria-label="Buscar">⌕</button><button class="cart-button" id="openCart">Sacola <span id="cartCount">0</span></button><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy"><p class="eyebrow"><span></span> VISTA A SUA HISTÓRIA</p><h1>O FUTEBOL<br>VIVE <em>EM VOCÊ.</em></h1><p class="hero-description">Camisas que carregam cores, histórias e paixões. Encontre a sua próxima camisa na Doze Store.</p><div class="hero-buttons"><a class="button button-orange" href="#catalogo">EXPLORAR CAMISAS <span>↗</span></a><a class="text-link" href="https://instagram.com/12storerp" target="_blank" rel="noreferrer">SIGA @12STORERP</a></div><div class="hero-proof"><div class="proof-mark">12</div><div><strong>DOZE STORE</strong><small>PAIXÃO QUE SE VESTE.</small></div></div></div>
+      <div class="hero-art"><div class="hero-glow"></div><div class="hero-outline">12</div><div class="hero-photo"><img src="assets/milan.webp" alt="Camisa rubro-negra do Milan disponível na Doze Store"></div><div class="hero-sticker">FOOTBALL<br><b>CULTURE</b><span>EST. 12</span></div><div class="vertical-note">CLUBES • SELEÇÕES • RETRÔ</div></div>
+      <div class="hero-bottom"><span>01 / COLEÇÃO DE CAMISAS</span><span>ROLE PARA DESCOBRIR ↓</span></div>
+    </section>
+    <section class="ticker" aria-label="Categorias"><div>CLUBES <b>✳</b> SELEÇÕES <b>✳</b> CAMISAS RETRÔ <b>✳</b> PAIXÃO PELO FUTEBOL <b>✳</b> CLUBES <b>✳</b> SELEÇÕES <b>✳</b> CAMISAS RETRÔ <b>✳</b></div></section>
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> ESCOLHA A SUA</p><h2>CAMISAS EM <em>DESTAQUE</em></h2></div><p class="section-side-copy">Sua torcida, seu estilo.<br>Descubra a coleção.</p></div>
+      <div class="catalog-toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="Todos">Todas</button><button class="filter" data-filter="Clubes">Clubes</button><button class="filter" data-filter="Seleções">Seleções</button><button class="filter" data-filter="Retrô">Retrô</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar camisa ou time..."></label></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>Nenhuma camisa encontrada. Tente outra busca.</div>
+    </section>
+    <section class="manifesto" id="sobre"><div class="manifesto-number">12</div><div class="manifesto-content"><p class="eyebrow"><span></span> MAIS QUE UMA CAMISA</p><h2>É SOBRE O QUE<br><em>ELA REPRESENTA.</em></h2><p>Tem camisa que lembra uma final. Outra, um ídolo. E tem aquela que simplesmente combina com você. Na Doze Store, o futebol é parte do seu jeito de ser.</p><a class="text-link" href="https://instagram.com/12storerp" target="_blank" rel="noreferrer">CONHEÇA A DOZE NO INSTAGRAM ↗</a></div><div class="manifesto-side">DOZE STORE<br><b>FOOTBALL CULTURE</b></div></section>
+    <section class="contact-strip"><div><p class="eyebrow"><span></span> FICOU COM DÚVIDA?</p><h2>CHAMA A GENTE<br><em>NO WHATSAPP.</em></h2></div><a class="button button-orange" href="https://wa.me/5517996096607?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Doze%20Store!" target="_blank" rel="noreferrer">FALAR COM A LOJA ↗</a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><img src="assets/logo.webp" alt=""><span>DOZE <b>STORE</b></span></a><p>A SUA PAIXÃO. A SUA CAMISA.</p><div class="footer-links"><a href="https://instagram.com/12storerp" target="_blank" rel="noreferrer">INSTAGRAM</a><a href="https://wa.me/5517996096607" target="_blank" rel="noreferrer">WHATSAPP</a><a href="admin.html">PAINEL</a></div><small>© <span id="year"></span> DOZE STORE. TODOS OS DIREITOS RESERVADOS.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Sacola de compras"><div class="drawer-head"><div><p class="eyebrow">DOZE STORE</p><h3>SUA SACOLA <span id="drawerCount">(0)</span></h3></div><button class="close-btn" id="closeCart" aria-label="Fechar">×</button></div><div class="cart-items" id="cartItems"><p class="cart-empty">Sua sacola ainda está vazia.</p></div><div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">A combinar</strong></div><p>O pedido será enviado para a loja pelo WhatsApp. Frete e disponibilidade serão confirmados no atendimento.</p><button class="button button-orange full" id="checkout">FINALIZAR PELO WHATSAPP ↗</button></div></aside>
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Detalhes do produto"><button class="close-btn modal-close" id="closeModal">×</button><div id="modalContent"></div></div>
+  <script src="app.js"></script>
+</body></html>
